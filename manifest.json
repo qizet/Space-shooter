@@ -1,0 +1,28 @@
+{
+  "name": "Space Shooter",
+  "short_name": "Shooter",
+  "description": "Космический шутер с боссами, улучшениями и офлайн-режимом",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "landscape",
+  "background_color": "#05060a",
+  "theme_color": "#05060a",
+  "lang": "ru",
+  "categories": ["games", "action"],
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='32' fill='%2305060a'/%3E%3Cpath d='M96 32 L136 140 L96 112 L56 140 Z' fill='%234fd1ff'/%3E%3Ccircle cx='96' cy='96' r='12' fill='%23ffd166'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='85' fill='%2305060a'/%3E%3Cpath d='M256 85 L362 373 L256 298 L150 373 Z' fill='%234fd1ff'/%3E%3Ccircle cx='256' cy='256' r='32' fill='%23ffd166'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
